@@ -1,4 +1,4 @@
-[README.txt](https://github.com/user-attachments/files/35905622/README.txt)
+[README(1).txt](https://github.com/user-attachments/files/35905645/README.1.txt)
 MIROVINSKI FONDOVI I INFLACIJA (v1.82)
 ======================================
 
@@ -53,3 +53,62 @@ v1.82 (prosinac 2026.) - prva javna verzija: fondovi A, B, C 2006.-2025., inflac
 NAPOMENA
 --------
 Povijesni podaci služe isključivo za informiranje i nisu financijski savjet ni prognoza budućih prinosa.
+
+==============================================================
+ENGLISH VERSION
+==============================================================
+
+PENSION FUNDS AND INFLATION (v1.82)
+===================================
+
+Author: Siniša Svoger, 2026.
+Data up to 31 December 2025.
+
+SHORT DESCRIPTION
+-----------------
+Interactive comparison of returns of Croatian mandatory pension funds (AZ, Erste Plavi, PBZ CO, Raiffeisen; categories A, B, C) for 2006–2025, with inflation in Croatia, the EU and the world, and a calculator of investment value in euros. Sources: HANFA, DZS, Eurostat, World Bank.
+
+DESCRIPTION
+-----------
+An interactive web application for comparing the returns of mandatory (second pillar) pension funds in the Republic of Croatia from 2006 to 2025. It shows the annual nominal returns of the four pension companies (AZ, Erste Plavi, PBZ Croatia osiguranje and Raiffeisen) and the category average (the Mirex index) for category A, B and C funds. The category is selected with one click, and all views update immediately.
+
+Alongside the fund returns, the app shows annual inflation in Croatia, the European Union and the world. This makes it possible to judge whether pension savings kept and grew their real value, by comparing fund returns with the rise in consumer prices. Inflation is drawn on the chart as red lines in different styles, so it is clearly distinguished from the fund returns.
+
+The user enters an amount in euros invested at the beginning of 2006 and immediately sees its value at the end of 2025 for each fund, together with the average annual return. For comparison, the app also shows the amount needed just to preserve purchasing power according to inflation in Croatia, the EU and the world. The chart can show either the annual return (%) or the growth of the investment (€) year by year, and hovering over the chart shows the exact values for the selected year.
+
+Because categories A and C were introduced on 21 August 2014, the period 2006–2014 uses the return of the single original fund (today's category B), in which all members were at the time. This period is marked separately on the chart. Years for which data is not available are replaced with the category average and clearly marked with an asterisk.
+
+The data was collected from HANFA annual reports, the pension companies' reports to the Croatian Parliament, the funds' official websites, the Croatian Bureau of Statistics (DZS), Eurostat and the World Bank. All sources are listed at the bottom of the page with direct links, so every figure can be checked.
+
+The app is a single standalone HTML file, with no external dependencies and no collection of personal data, and it works in all modern browsers on computers and phones.
+
+HOW TO RUN
+----------
+1. Double-click index.html - it opens in your web browser.
+2. Enter an amount in euros, choose the category (A, B or C) and the chart type.
+No internet connection is needed.
+
+FILES
+-----
+index.html  - web application (chart, calculator, data sources)
+README.txt  - this description (Croatian and English)
+README.md   - description for GitHub
+
+MAIN DATA SOURCES
+-----------------
+- HANFA (Croatian Financial Services Supervisory Agency), annual reports 2010-2015
+- Joint reports on mandatory pension funds to the Croatian Parliament 2015-2025
+- Reports of the pension companies (AZ, PBZ CO, Raiffeisen, Erste Plavi)
+- hrportfolio.hr (returns 2019-2024)
+- World Bank / FRED - inflation in Croatia, the EU and the world
+- Croatian Bureau of Statistics (DZS) - inflation in Croatia 2025
+- Eurostat - EU inflation 2025
+The full list with links is at the bottom of the app.
+
+VERSIONS
+--------
+v1.82 (December 2026) - first public version: funds A, B, C 2006-2025, inflation HR/EU/world, euro calculator, list of sources.
+
+NOTE
+----
+The historical data is for information only and is not financial advice or a forecast of future returns.
