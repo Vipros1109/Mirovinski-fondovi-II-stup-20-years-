@@ -1,5 +1,4 @@
-[README(1).txt](https://github.com/user-attachments/files/35905645/README.1.txt)
-MIROVINSKI FONDOVI I INFLACIJA (v1.82)
+MIROVINSKI FONDOVI I INFLACIJA (v1.88)
 ======================================
 
 Autor: Siniša Svoger, 2026.
@@ -48,6 +47,12 @@ Potpuni popis s poveznicama nalazi se na dnu aplikacije.
 
 VERZIJE
 -------
+v1.88 (prosinac 2026.) - zumiranje dijagrama: tipke + / - / ◀ / ▶ / Prikaži sve, kotačić miša, povlačenje mišem preko raspona godina, dva prsta na mobitelu, dvoklik za cijeli prikaz.
+v1.87 (prosinac 2026.) - u prikazu "Godišnji prinos (%)" uz postotak se u zagradi prikazuje i vrijednost uloga u eurima.
+v1.86 (prosinac 2026.) - uklonjen prikaz "Realna vrijednost (€)".
+v1.85 (prosinac 2026.) - novi prikaz "Cijena zlata (€/oz)" s cijenama na kraju svake godine 2005.-2025. i tablicom.
+v1.84 (prosinac 2026.) - novi prikaz "Realna vrijednost (€)" (iznosi preračunati prema inflaciji u Hrvatskoj) i tablica vrijednosti po godinama.
+v1.83 (prosinac 2026.) - dodana ljubičasta linija: godišnja promjena cijene zlata u eurima.
 v1.82 (prosinac 2026.) - prva javna verzija: fondovi A, B, C 2006.-2025., inflacija HR/EU/svijet, kalkulator u eurima, popis izvora.
 
 NAPOMENA
@@ -58,7 +63,7 @@ Povijesni podaci služe isključivo za informiranje i nisu financijski savjet ni
 ENGLISH VERSION
 ==============================================================
 
-PENSION FUNDS AND INFLATION (v1.82)
+PENSION FUNDS AND INFLATION (v1.88)
 ===================================
 
 Author: Siniša Svoger, 2026.
@@ -107,6 +112,12 @@ The full list with links is at the bottom of the app.
 
 VERSIONS
 --------
+v1.88 (December 2026) - chart zoom: + / - / ◀ / ▶ / Prikaži sve buttons, mouse wheel, drag across a range of years, two-finger pinch on phones, double-click to reset.
+v1.87 (December 2026) - the "Godišnji prinos (%)" view now also shows the investment value in euros in brackets next to each percentage.
+v1.86 (December 2026) - removed the "Realna vrijednost (€)" view.
+v1.85 (December 2026) - new "Cijena zlata (€/oz)" view with year-end gold prices 2005-2025 and a table.
+v1.84 (December 2026) - new "Realna vrijednost (€)" view (values adjusted for Croatian inflation) and a year-by-year table of values.
+v1.83 (December 2026) - added purple line: annual gold price change in euros.
 v1.82 (December 2026) - first public version: funds A, B, C 2006-2025, inflation HR/EU/world, euro calculator, list of sources.
 
 NOTE
