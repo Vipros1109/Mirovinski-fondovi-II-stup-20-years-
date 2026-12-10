@@ -1,4 +1,4 @@
-﻿MIROVINSKI FONDOVI I INFLACIJA (v1.88)
+﻿MIROVINSKI FONDOVI I INFLACIJA (v1.97)
 ======================================
 
 Autor: Siniša Svoger, 2026.
@@ -47,6 +47,15 @@ Potpuni popis s poveznicama nalazi se na dnu aplikacije.
 
 VERZIJE
 -------
+v1.97 (prosinac 2026.) - na dnu stranice ostala je samo tipka "Podrži autora", bez teksta.
+v1.96 (prosinac 2026.) - jasno navedeno da donacija ide preko Revoluta (tipka i tekst).
+v1.95 (prosinac 2026.) - ikona donacije: pivo umjesto kave.
+v1.94 (prosinac 2026.) - tipka "Podrži autora 1,70 €" (Revolut: https://revolut.me/siniaxox4) gore desno i u okviru iznad podnožja.
+v1.93 (prosinac 2026.) - "Moderni" prikaz zamijenjen prikazom SF (znanstvenofantastično HUD sučelje): neonska cijan/magenta paleta, mreža u pozadini, odrezani kutovi, šesterokutne ikone, fontovi Orbitron, Chakra Petch i Rajdhani, animirana linija skeniranja na grafu.
+v1.92 (prosinac 2026.) - Moderni prikaz: fontovi Space Grotesk i Manrope, linijske ikone u zaobljenim pločicama; tipka za prikaz grafa preko cijelog zaslona (gore desno u grafu), povratak tipkom Esc ili istom tipkom.
+v1.91 (prosinac 2026.) - izbor prikaza gore desno: Klasični, Retro 90-ih (pikselni font VT323, stil strateških igara 90-ih) i Moderni (tamni, gradijenti); odabir se pamti u pregledniku.
+v1.90 (prosinac 2026.) - novi naslov: "Godišnji prinosi po mirovinskim fondovima II. stupa uz prikaz cijene zlata, službene inflacije i S&P 500 indeksa".
+v1.89 (prosinac 2026.) - dodan S&P 500 (ukupni prinos s dividendama, u eurima; crna linija, u tamnom načinu bijela); ikonice za uključivanje/isključivanje fondova, inflacije, zlata i S&P 500; napomena o naknadama (naknade fondova uračunate, troškovi zlata i ETF-a nisu); novi izvori 14-18.
 v1.88 (prosinac 2026.) - zumiranje dijagrama: tipke + / - / ◀ / ▶ / Prikaži sve, kotačić miša, povlačenje mišem preko raspona godina, dva prsta na mobitelu, dvoklik za cijeli prikaz.
 v1.87 (prosinac 2026.) - u prikazu "Godišnji prinos (%)" uz postotak se u zagradi prikazuje i vrijednost uloga u eurima.
 v1.86 (prosinac 2026.) - uklonjen prikaz "Realna vrijednost (€)".
@@ -63,7 +72,7 @@ Povijesni podaci služe isključivo za informiranje i nisu financijski savjet ni
 ENGLISH VERSION
 ==============================================================
 
-PENSION FUNDS AND INFLATION (v1.88)
+PENSION FUNDS AND INFLATION (v1.97)
 ===================================
 
 Author: Siniša Svoger, 2026.
@@ -112,6 +121,15 @@ The full list with links is at the bottom of the app.
 
 VERSIONS
 --------
+v1.97 (December 2026) - only the "Support the author" button remains at the bottom of the page, without text.
+v1.96 (December 2026) - clearly states that donations go through Revolut (button and text).
+v1.95 (December 2026) - donation icon: beer instead of coffee.
+v1.94 (December 2026) - "Support the author EUR 1.70" button (Revolut: https://revolut.me/siniaxox4) at the top right and in a box above the footer.
+v1.93 (December 2026) - "Modern" display replaced by SF (sci-fi HUD interface): neon cyan/magenta palette, background grid, cut corners, hexagonal icons, Orbitron, Chakra Petch and Rajdhani fonts, animated scan line on the chart.
+v1.92 (December 2026) - Modern display: Space Grotesk and Manrope fonts, line icons on rounded tiles; full-screen button for the chart (top right of the chart), exit with Esc or the same button.
+v1.91 (December 2026) - display switcher at the top right: Classic, Retro 90s (VT323 pixel font, 90s strategy game style) and Modern (dark, gradients); the choice is remembered in the browser.
+v1.90 (December 2026) - new title: "Annual returns of Croatian second-pillar pension funds, with the gold price, official inflation and the S&P 500 index".
+v1.89 (December 2026) - added S&P 500 (total return with dividends, in euros; black line, white in dark mode); icon buttons to show/hide funds, inflation, gold and S&P 500; note on fees (fund fees included, gold and ETF costs not); new sources 14-18.
 v1.88 (December 2026) - chart zoom: + / - / ◀ / ▶ / Prikaži sve buttons, mouse wheel, drag across a range of years, two-finger pinch on phones, double-click to reset.
 v1.87 (December 2026) - the "Godišnji prinos (%)" view now also shows the investment value in euros in brackets next to each percentage.
 v1.86 (December 2026) - removed the "Realna vrijednost (€)" view.
