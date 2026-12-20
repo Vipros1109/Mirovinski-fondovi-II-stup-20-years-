@@ -1,8 +1,8 @@
-MIROVINSKI FONDOVI I INFLACIJA (v1.97)
+MIROVINSKI FONDOVI I INFLACIJA (v1.99)
 ======================================
 
 Autor: Siniša Svoger, 2026.
-Podaci do 31. 12. 2025.
+Podaci do 11. 12. 2026. (2026. djelomično).
 
 KRATKI OPIS
 -----------
@@ -47,6 +47,8 @@ Potpuni popis s poveznicama nalazi se na dnu aplikacije.
 
 VERZIJE
 -------
+v1.99 (prosinac 2026.) - dodana 2026. kao djelomična godina: fondovi i Mirex do 30. 11. 2026., zlato, S&P 500, DAX, Euro Stoxx 50 i CROBEX do 11. 12. 2026., MSCI do 30. 11. 2026., inflacija HR (studeni), EU (listopad) i svijet (projekcija MMF-a); projekcija počinje 1. 1. 2027.; izvori 20-26.
+v1.98 (prosinac 2026.) - dodani indeksi MSCI ACWI, MSCI EM, DAX, Euro Stoxx 50 i CROBEX (crne/bijele linije s različitim crtkanjem, svaki se zasebno uključuje); polje "Mjesečna uplata (€)" za izračun s redovitim uplatama; nova kartica "Projekcija (budućnost)" s vlastitim prinosom, rasponom scenarija, inflacijom i preuzimanjem povijesnog prosjeka; izvori 16-19.
 v1.97 (prosinac 2026.) - na dnu stranice ostala je samo tipka "Podrži autora", bez teksta.
 v1.96 (prosinac 2026.) - jasno navedeno da donacija ide preko Revoluta (tipka i tekst).
 v1.95 (prosinac 2026.) - ikona donacije: pivo umjesto kave.
@@ -72,7 +74,7 @@ Povijesni podaci služe isključivo za informiranje i nisu financijski savjet ni
 ENGLISH VERSION
 ==============================================================
 
-PENSION FUNDS AND INFLATION (v1.97)
+PENSION FUNDS AND INFLATION (v1.99)
 ===================================
 
 Author: Siniša Svoger, 2026.
@@ -121,6 +123,8 @@ The full list with links is at the bottom of the app.
 
 VERSIONS
 --------
+v1.99 (December 2026) - added 2026 as a partial year: funds and Mirex to 30 Nov 2026; gold, S&P 500, DAX, Euro Stoxx 50 and CROBEX to 11 Dec 2026; MSCI to 30 Nov 2026; inflation HR (Nov), EU (Oct) and world (IMF projection); projection starts 1 Jan 2027; sources 20-26.
+v1.98 (December 2026) - added MSCI ACWI, MSCI EM, DAX, Euro Stoxx 50 and CROBEX indices (black/white lines with different dash patterns, each can be switched on/off); "Monthly contribution (EUR)" field; new "Projection (future)" tab with your own return, scenario range, inflation and historical-average presets; sources 16-19.
 v1.97 (December 2026) - only the "Support the author" button remains at the bottom of the page, without text.
 v1.96 (December 2026) - clearly states that donations go through Revolut (button and text).
 v1.95 (December 2026) - donation icon: beer instead of coffee.
